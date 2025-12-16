@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/build",
+  "command": "/usr/bin/clang++  -I/Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/include -g -arch arm64 -std=gnu++17 -o CMakeFiles/n-body.dir/src/nbody/dummy.cpp.o -c /Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/src/nbody/dummy.cpp",
+  "file": "/Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/src/nbody/dummy.cpp"
+},
+{
+  "directory": "/Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/build",
+  "command": "/usr/bin/clang++  -I/Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/include -g -arch arm64 -std=gnu++17 -o CMakeFiles/simulate.dir/src/main.cpp.o -c /Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/src/main.cpp",
+  "file": "/Users/toma/GitHub/Masse_ist_Macht_Galaxy_Crash/src/main.cpp"
+}
+]
